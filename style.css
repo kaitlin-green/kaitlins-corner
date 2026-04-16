@@ -1,0 +1,870 @@
+*,
+*::before,
+*::after{
+	box-sizing:border-box;
+}
+
+*{
+	margin: 0px;
+	padding: 0px;
+}
+
+main {
+	background-color: white;
+	padding: 5% 5%;
+}
+
+h1 {
+	font-size: 4.8rem;
+	text-align: center;
+	font-family: "Playfair Display SC", serif;
+}
+
+h2 {
+	font-size: 3rem;
+	font-family: "Playfair Display SC", serif;
+	justify-content: center;
+}
+
+h3 {
+	font-size: 1.87rem;
+	font-family: "DM Sans";
+	color: black;
+	padding: 0px 0px 10px 0px;
+}
+
+p {
+	font-size: 1rem;
+	font-family: "Libre Franklin";
+}
+
+a {
+	text-decoration: none;
+	color: black;
+}
+
+button {
+	background-color: #5a7b8d;
+	color: white;
+	font-size: 1.2rem;
+	padding: 7px;
+}
+
+/* DESKTOP NAV */
+
+.navbar {
+	height: 50px;
+	background-color: #5A7B8D;
+	display: flex;
+	justify-content: right;
+	align-items: center;
+}
+
+.navbar ul {
+	list-style-type: none;
+	background-color: #5A7B8D;
+	display: flex;
+	justify-content: right;
+	gap: 15px;
+}
+
+.navbar a {
+	color: white;
+	text-decoration: none;
+	align-items: center;
+	padding: 15px;
+	font-size: 1.6rem;
+}
+
+
+
+/* beginning of mobilenav style*/
+
+.mobilenav {
+  display: flex;
+  width: 100%;
+  background-color: #C06C84;
+}
+
+.mobilenav > * {
+/*   flex-grow: 1; */
+}
+
+.mobilenav h1 {
+  	margin-left: 1rem;
+}
+
+.mobilenav a {
+  text-decoration: none;
+  font-family: "DM Sans";
+}
+
+/* "Hide" checkbox -- moves it off screen*/
+#menu-btn {
+  position: absolute;
+  top: -100%;
+  left: -100%;
+}
+
+/* Hide hamburger for bigger screens */
+.menu-icon {
+  visibility: hidden;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 250px;
+  margin-right: 2rem;
+}
+
+.mobilenav {
+	display: none;
+}
+
+/* end of mobilenav style */
+
+
+
+
+
+
+/* BEGINNING OF INDEX STYLE */
+
+.masthead {
+	background-color: #C06C84;
+	color: white;
+	width: 100%;
+	height: 100%;
+	padding: 32px 32px;
+	margin: 0px;
+	display: flex;
+	justify-content: center;
+}
+
+.introlayout {
+	display: flex;
+	justify-content: center;
+}
+
+
+.intro {
+	width: 50%;
+	padding: 0 0 40px 0;
+	justify-content: center;
+}
+
+.intro h2 {
+	width: 100%;
+	height: 50%%;
+	padding: 0px 0px 20px 0px;
+	color: #2E4C63;
+	justify-content: Left;
+	display: flex;
+}
+
+.intro p {
+	width: 100%;
+	padding: 15px;
+	justify-content: left;
+	display: flex;
+}
+
+.introimg {
+	width: 100%;
+	padding: 5%;
+	justify-content: center;
+	align-items: center;
+}
+
+.recs {
+	background-color: #F7DDDC;
+	padding: 15px;
+	margin: 0px;
+}
+
+.recs h2 {
+	padding: 20px;
+	justify-content: center;
+	display: flex;
+}
+
+.recs p {
+	text-align: center;
+}
+
+.options {
+	background-color: #F7DDDC;
+	display: flex;
+	gap: 15px;
+	padding: 15px 0px 0px 0px;
+}
+
+.genre {
+	width: 1000%;
+	padding: 15 px;
+	dipslay: flex;
+	text-align: center;
+}
+
+
+
+.reviews h2 {
+	padding: 20px;
+	text-align: center;
+	display: flex;
+}
+
+.content {
+	display: flex;
+	gap: 15px;
+	padding: 15px 0px 0px 0px;
+}
+
+.lefttop {
+	background-color: #f5e8e0;
+	border: darkgray;
+	padding: 15px;
+	width: 33%;
+	text-align: center;
+}
+
+.middletop {
+	background-color: #f7dddc;
+	padding: 15px;
+	width: 33%;
+	text-align: center;
+}
+
+.righttop {
+	background-color: #f5e8e0;
+	padding: 15px;
+	width: 33%;
+	text-align: center;
+}
+
+
+
+.footer {
+	background-color: darkgray;
+	width: 100%;
+}
+
+
+
+
+
+
+
+
+
+/* BEGININNING OF RECS STYLE */
+
+.recshead h2 {
+	width: 100%;
+	height: 100%;
+	padding: 0px 0px 15px 0px;
+	color: #2E4C63;
+	justify-content: Left;
+	display: flex;
+}
+
+.recshead p {
+	width: 100%;
+	heigh: 100%;
+	padding: 0px 0px 40px 0px;
+	justify-content: left;
+	display: flex;
+}
+
+
+.fictioncontent {
+	display: flex;
+	gap: 15px;
+	padding: 30px 0px;
+}
+
+.fictioncontent p {
+	padding: 5px 0%;
+}
+
+.brightcreatures {
+	background-color: #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.carriesoto {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.brightyoungwomen {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.humans {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.scificontent {
+	display: flex;
+	gap: 15px;
+	padding: 30px 0px;
+}
+
+
+.scificontent p {
+	padding: 5px 0%;
+}
+
+.recursion {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.projecthailmary {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.timewar {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.fahrenheit {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+
+.darkacademia {
+	display: flex;
+	gap: 15px;
+	padding: 30px 0px;
+}
+
+.darkacademia p {
+	padding: 5px 0%;
+}
+
+.secrethistory {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.villains {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.babel {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.bunny {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+
+.mysterycontent {
+	display: flex;
+	gap: 15px;
+	padding: 30px 0px;
+}
+
+
+.mysterycontent p {
+	padding: 5px 0%;
+}
+
+.god {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.devil {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.evelyn {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+.alperton {
+	background-color:  #F5E8E0;
+	border: darkgray;
+	padding: 15px;
+	width: 25%;
+	text-align: left;
+}
+
+
+
+
+
+
+/* BEGINNING OF ABOUT STYLE */
+
+.aboutlayout {
+	display: flex;
+	justify-content: center;
+}
+
+.abouthead h2 {
+	width: 100%;
+	height: 100%;
+	padding: 0px 0px 15px 0px;
+	color: #2E4C63;
+	justify-content: Left;
+	display: flex;
+}
+
+.aboutinfo p {
+	width: 75%;
+	heigh: 100%;
+	padding: 0px 0px 20px 0px;
+	justify-content: left;
+	display: flex;
+}
+
+.aboutimg {
+	justify-content: center;
+	display: flex;
+}
+
+@media (max-width: 600px) {
+	.aboutlayout {
+		flex-direction: column;
+	}
+	.aboutimg {
+		width: 100%
+	}
+}
+
+
+
+
+
+
+
+
+/* BEGININNING OF FOOTER STYLE */
+
+.footer {
+	padding: 30px 15px;
+	background-color: #e5c1bd;
+}
+	
+
+
+
+
+
+
+
+
+/* BEGINNING OF MEDIA QUERIES */
+
+
+@media (max-width: 1023px) {
+	.content {
+		flex-direction: column;
+	}
+
+	.fictioncontent {
+		flex-direction: column;
+	}
+
+	.brightcreatures {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.carriesoto {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.brightyoungwomen {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.humans {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.scificontent{
+		flex-direction: column;
+	}
+
+	.recursion {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.projecthailmary {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.timewar {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.fahrenheit {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.darkacademia {
+		flex-direction: column;
+	}
+
+	.secrethistory {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.villains {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.babel {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.bunny {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.mysterycontent {
+		flex-direction: column;
+	}
+
+	.god {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.devil {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.evelyn {
+		width: 50%;
+		padding: 15px;
+	}
+
+	.alperton {
+		width: 50%;
+		padding: 15px;
+	}
+}
+
+@media (max-width: 600px) {
+	.intro h2 {
+		text-align: center;
+		justify-content: center;
+	}
+
+	.intro p {
+		text-align: center;
+		justify-content: center;
+	}
+
+	.introimg {
+		display: none;
+	}
+
+	.content {
+		flex-direction: column;
+	}
+
+	.lefttop {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.middletop {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.righttop {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.fictioncontent {
+		flex-direction: column;
+	}
+
+	.brightcreatures {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.carriesoto {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.brightyoungwomen {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.humans {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.scificontent{
+		flex-direction: column;
+	}
+
+	.recursion {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.projecthailmary {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.timewar {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.fahrenheit {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.darkacademia {
+		flex-direction: column;
+	}
+
+	.secrethistory {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.villains {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.babel {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.bunny {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.mysterycontent {
+		flex-direction: column;
+	}
+
+	.god {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.devil {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.evelyn {
+		width: 100%;
+		padding: 15px;
+	}
+
+	.alperton {
+		width: 100%;
+		padding: 15px;
+	}
+
+}
+
+@media (max-width: 600px) {
+	.masthead {
+		display:none;
+	}
+
+	.navbar {
+		display: none;
+	}
+}	
+
+@media screen and (max-width: 600px) {
+  
+  .mobilenav {
+    display: grid;
+    grid-template-areas:
+       "title   title   hamburger"
+       "nav     nav     nav";
+  }
+  
+  .mobilenav h1 {
+    grid-area: title;
+  }
+  
+  .menu a {
+    text-decoration: none;
+    color: black;
+  }
+
+  .menu-btn {
+    display: none;
+  }
+
+  .menu-icon {
+    grid-area: hamburger;
+    cursor: pointer;
+    display: flex;
+    justify-content: flex-end;
+    align-items: baseline;
+    padding: 30px 20px 30px 0;
+    position: relative;
+    user-select: none;
+    visibility: visible;
+  }
+
+  .navicon {
+    background: #333;
+    display: block;
+    height: 2px;
+    width: 18px;
+    position: relative;
+  }
+
+  .navicon:before {
+    top: 5px;
+  }
+
+  .navicon:after {
+    top: -5px;
+  }
+
+  .navicon:before, .navicon:after {
+    background: #333;
+    display: block;
+    width: 100%;
+    height: 100%;
+    content: '';
+    position: absolute;
+    transition: all .2s ease-out;
+  }
+
+  .menu {
+    grid-area: nav;
+    max-width: unset;
+    max-height: 0;
+    transition: max-height .2s ease-out;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .menu a {
+    padding: 20px 20px;
+    border-right: 1px solid #f4f4f4;
+    background-color: #eee;
+    width: 100%;
+    text-align: center;
+  }
+
+  .menu-btn:checked ~ .menu {
+    max-height: 240px;
+  }
+
+  .menu-btn:checked ~ .menu-icon .navicon {
+    background: transparent;
+  }
+
+  .menu-btn:checked ~ .menu-icon .navicon:before {
+    transform: rotate(-45deg);
+  }
+
+  .menu-btn:checked ~ .menu-icon .navicon:after {
+    transform: rotate(45deg);
+  }
+
+  .menu-btn:checked ~ .menu-icon .navicon:before,
+  .menu-btn:checked ~ .menu-icon .navicon:after {
+    top: 0;
+  }
+}
+
+
+
